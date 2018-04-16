@@ -8,4 +8,5 @@ This is a collection of ideas for making the ops job less annoying/more efficien
 5) Check ports and network and their connections
 6) Display backend info for servers (e.g. which bb, which router, etc)
 
-## B) 
+## B) Increase convenience for support/admins
+1) 
