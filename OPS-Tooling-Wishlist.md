@@ -16,7 +16,11 @@ This is a collection of ideas for making the ops job less annoying/more efficien
 2) Ability to use all of Elektra as cloud admin (also access projects as cloud admin)
   2a) Alternative/additional idea: create cloud_support role that everybody who has to do support gets via CAM group. If you have this role in a project context you are super admin in the project (equivalent to all admin roles) and will see extra buttons/info relevant for support activities (see below for some examples)
 3) Buttons only support people can see:
-   * See this instance in VCenter
+   * See this instance/volume in VCenter
    * See this loadbalancer in F5
-   * Open an openstack console in this context
-   * Create a test instance in this project (e.g. coreos, small, autoprovision support person's public key, auto-attach FIP)
+   * Open an OpenStack console in this context (reactivate WebCLI? Open shell and start OS docker image with correct scope?)
+   * Create a test instance in this project (e.g. coreos, small, auto-provision support person's public key, auto-attach FIP)
+4) Find ways to make kibana more usable:
+   * Fix multiline log message problem
+   * Maybe develop some preconfigured query strings for common search patterns with the experts who can actually find stuff in kibana
+5) Universal search: search by object identifier without having to know what type of object it is
