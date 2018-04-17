@@ -2,11 +2,21 @@ This is a collection of ideas for making the ops job less annoying/more efficien
 
 ## A) Automatic connectivity info and checks
 1) Ping/SSH tool (triggered from Elektra) which tries to ping/ssh a server from within the server's private network and from outside the private network and prints the result (auto-add ssh/ping script to network node image?)
-2) Show security group settings for a server: OpenStack side + VCenter side
+2) Compare config on OpenStack and hardware backend side: 
+   * Security group settings OpenStack side + VCenter side
+   * Loadbalancer OpenStack + F5
+   * Network OpenStack + ASR
 3) Tool that takes a server, protocol and port and tells you whether the current configuration allows ingress/egress for that protocol/port combination (also for endusers)
 4) Router sanity check from Elektra (without having to log into the hardware device)
 5) Check ports and network and their connections
 6) Display backend info for servers (e.g. which bb, which router, etc)
 
 ## B) Increase convenience for support/admins
-1) 
+1) One button to "make me admin in this project" (instead of tediously having to click all the roles. Similarly: one button to "remove all roles". Even better: remove admin again after a time to prevent permission sprawl
+2) Ability to use all of Elektra as cloud admin (also access projects as cloud admin)
+  2a) Alternative/additional idea: create cloud_support role that everybody who has to do support gets via CAM group. If you have this role in a project context you are super admin in the project (equivalent to all admin roles) and will see extra buttons/info relevant for support activities (see below for some examples)
+3) Buttons only support people can see:
+   * See this instance in VCenter
+   * See this loadbalancer in F5
+   * Open an openstack console in this context
+   * Create a test instance in this project (e.g. coreos, small, autoprovision support person's public key, auto-attach FIP)
