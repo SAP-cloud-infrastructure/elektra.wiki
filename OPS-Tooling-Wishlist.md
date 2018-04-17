@@ -12,7 +12,7 @@ This is a collection of ideas for making the ops job less annoying/more efficien
 6) Display backend info for servers (e.g. which bb, which router, etc)
 
 ## B) Increase convenience for support/admins
-1) One button to "make me admin in this project" (instead of tediously having to click all the roles. Similarly: one button to "remove all roles". Even better: remove admin again after a time to prevent permission sprawl
+1) One button to "make me admin in this project" (instead of tediously having to click all the roles. Similarly: one button to "remove all roles". Even better: remove admin again after a time to prevent permission sprawl (trusts?)
 2) Ability to use all of Elektra as cloud admin (also access projects as cloud admin)
   2a) Alternative/additional idea: create cloud_support role that everybody who has to do support gets via CAM group. If you have this role in a project context you are super admin in the project (equivalent to all admin roles) and will see extra buttons/info relevant for support activities (see below for some examples)
 3) Buttons only support people can see:
