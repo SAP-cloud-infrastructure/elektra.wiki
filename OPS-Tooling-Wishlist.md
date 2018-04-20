@@ -26,6 +26,7 @@ This is a collection of ideas for making the ops job less annoying/more efficien
    * Maybe develop some preconfigured query strings for common search patterns with the experts who can actually find stuff in kibana
 6) Universal search: search by object identifier without having to know what type of object it is
 7) "Global" Elektra: global universal search. Easier switching between regions while keeping context
+8) Use another OTP method for two factor that doesn't rely on internal systems to be reachable
 
 ## C) Improvements to the support ticket process
 1) "Create support ticket" button(s) in Elektra (general button on project level and then maybe a button for specific objects (e.g. server, volume, loadbalancer,...):
